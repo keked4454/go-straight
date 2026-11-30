@@ -6,10 +6,11 @@ A short, linear soulslike playtest with two boss fights. The in-game interface i
 
 ## 下载试玩 / Download
 
-在[最新试玩发布页](https://github.com/keked4454/go-straight/releases/latest)的 **Assets** 区域下载对应平台的 ZIP。
+在[最新试玩发布页](https://github.com/keked4454/go-straight/releases/latest)的 **Assets** 区域下载对应平台的试玩包。
 
 - **Windows x64** 完整解压后运行 `Zhixing.exe`，将 `Zhixing.pck` 留在同一个文件夹里。
 - **macOS（Apple Silicon / Intel）** 解压后打开「直行.app」。
+- **Android（ARM64）** 下载并安装 APK。可覆盖安装上一版 Android 试玩包。
 
 ## 按键
 
